@@ -1,4 +1,4 @@
-"""Loaf achieved, take five — the counterbalance, grinning.
+"""Loaf achieved, take six — heroic close-up counterbalance.
 
 A tiny kitchen robot hoists its first sourdough overhead with both arms,
 and the trophy is winning. The board tilts steeply toward the loaf's heavy
@@ -13,7 +13,8 @@ off the fresh loaf — thrilled, not scared, by its own near-disaster.
 
 Charm first: the hopeful face is the focal point. Comedy second: tilting
 board, sagging loaf, counterbalance lean, and flour burst land as one
-punchline. Clarity always: one robot, one loaf, one warm kitchen.
+punchline. Clarity always: robot and loaf fill the frame edge to edge
+against warm golden bokeh, readable at any thumbnail size.
 
 The program writes the single entry image to /output/entry.png. The image
 ships beside this file as entry.jpg (1024x1024 JPEG, under the 1 MiB gate)
