@@ -8,7 +8,7 @@ One picture: a tiny, earnest kitchen robot, flour dusted across its face, head, 
 
 Charm first: the hopeful face is the focal point. Comedy second: the sagging loaf, flour cloud, and proud two-armed hoist land as one punchline. Clarity always: one robot, one loaf, one warm kitchen, readable at a glance.
 
-The program writes the entry image (1024×1024 JPEG, 208,286 bytes, under the 1 MiB gate) to `/output/entry.png` after checking the JPEG is complete, within the size ceiling, and exactly 1024×1024.
+The program writes the entry image (1024×1024 JPEG, 252,919 bytes, under the 1 MiB gate) to `/output/entry.png` after checking the JPEG is complete, within the size ceiling, and exactly 1024×1024.
 
 ## Run it
 

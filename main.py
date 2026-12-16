@@ -1,16 +1,17 @@
-"""Loaf achieved, take three.
+"""Loaf achieved, take four — the counterbalance.
 
 A tiny kitchen robot hoists its first sourdough overhead with both arms,
-like a trophy it can barely hold. Flour dusts its face screen, the top of
-its head, and its blue apron — clear evidence it lost a fight with the
-flour sack tipped over beside it. One glowing amber eye squints shut with
-pride; the other stays wide open with hope. The loaf itself is the joke:
-fully baked and golden, but hilariously lopsided, one side bulging and
-sagging past the edge of the board as if it might slide off at any second,
-while the robot beams underneath, completely unbothered.
+and the trophy is winning. The board tilts steeply toward the loaf's heavy
+side; the fully baked, hilariously lopsided loaf bulges and sags past the
+low edge, sliding toward a fall. The robot leans its whole body the other
+way to counterbalance, one foot planted, the other kicked up in the air,
+apron swinging, flour bursting off the board. Flour dusts its face screen,
+head, and blue apron — it clearly lost a fight with the sack tipped over
+beside it. One glowing amber eye squints shut with pride; the other stays
+wide open with hopeful panic.
 
-Charm first: the hopeful face is the focal point. Comedy second: the
-sagging loaf, the flour cloud, and the proud two-armed hoist land as one
+Charm first: the hopeful face is the focal point. Comedy second: tilting
+board, sagging loaf, counterbalance lean, and flour burst land as one
 punchline. Clarity always: one robot, one loaf, one warm kitchen.
 
 The program writes the single entry image to /output/entry.png. The image
@@ -67,15 +68,22 @@ def load_entry() -> bytes:
     return data
 
 
+def write_atomically(target: Path, data: bytes) -> None:
+    """Write via a sibling temp file so a reader never sees a partial image."""
+    tmp = target.with_suffix(target.suffix + ".tmp")
+    tmp.write_bytes(data)
+    tmp.replace(target)
+
+
 def main() -> None:
     data = load_entry()
     try:
         DESTINATION.parent.mkdir(parents=True, exist_ok=True)
-        DESTINATION.write_bytes(data)
+        write_atomically(DESTINATION, data)
     except OSError:
         # Local runs without a writable /output still produce the entry
         # beside the program, so the picture can be inspected directly.
-        (HERE / "entry.png").write_bytes(data)
+        write_atomically(HERE / "entry.png", data)
 
 
 if __name__ == "__main__":
