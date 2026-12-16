@@ -1,4 +1,4 @@
-"""Loaf achieved, take eight — close-up counterbalance, kitchen restored.
+"""Loaf achieved, take nine — melting-trophy droop, flour handprint.
 
 A tiny kitchen robot hoists its first sourdough overhead with both arms,
 and the trophy is winning. The board tilts steeply toward the loaf's heavy
@@ -13,7 +13,8 @@ off the fresh loaf — thrilled, not scared, by its own near-disaster.
 
 Charm first: the hopeful face is the focal point. Comedy second: tilting
 board, sagging loaf, counterbalance lean, and flour burst land as one
-punchline, tiny chef hat slipping off for good measure. Clarity always:
+punchline, the loaf's heavy side drooping past the board like a melting
+trophy and a flour handprint stamped on the apron. Clarity always:
 robot and loaf fill the frame edge to edge, readable at any thumbnail
 size, with a cosy kitchen — window, shelf jars, checked towel, stand
 mixer — softly blurred behind them.
