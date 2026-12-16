@@ -41,7 +41,11 @@ def jpeg_dimensions(data: bytes) -> tuple[int, int]:
             raise ValueError("entry.jpg: malformed JPEG segment")
         marker = data[pos + 1]
         if marker in SOF_MARKERS:
+            if pos + 9 > len(data):
+                raise ValueError("entry.jpg: truncated start-of-frame segment")
             height, width = struct.unpack(">HH", data[pos + 5 : pos + 9])
+            if width == 0 or height == 0:
+                raise ValueError("entry.jpg: zero dimension in start-of-frame")
             return width, height
         if marker in (0xD8, 0x01) or 0xD0 <= marker <= 0xD7:
             pos += 2  # standalone markers carry no length
