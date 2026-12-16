@@ -1,4 +1,4 @@
-"""Loaf achieved, take four — the counterbalance.
+"""Loaf achieved, take five — the counterbalance, grinning.
 
 A tiny kitchen robot hoists its first sourdough overhead with both arms,
 and the trophy is winning. The board tilts steeply toward the loaf's heavy
@@ -8,7 +8,8 @@ way to counterbalance, one foot planted, the other kicked up in the air,
 apron swinging, flour bursting off the board. Flour dusts its face screen,
 head, and blue apron — it clearly lost a fight with the sack tipped over
 beside it. One glowing amber eye squints shut with pride; the other stays
-wide open with hopeful panic.
+wide open with hope, mouth open in a triumphant grin while steam curls
+off the fresh loaf — thrilled, not scared, by its own near-disaster.
 
 Charm first: the hopeful face is the focal point. Comedy second: tilting
 board, sagging loaf, counterbalance lean, and flour burst land as one
